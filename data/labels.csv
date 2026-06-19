@@ -1,0 +1,4 @@
+label,text
+agent,"analyze documents connect facts explain results"
+training,"small supervised datasets trainable classifier"
+search,"tokenization term counts inverse document frequency source snippets"

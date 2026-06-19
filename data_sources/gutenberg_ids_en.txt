@@ -1,0 +1,22 @@
+# English public-domain starter corpus from Project Gutenberg.
+# Add more numeric Gutenberg IDs here, one per line.
+1342    Pride and Prejudice
+84      Frankenstein
+11      Alice's Adventures in Wonderland
+1661    The Adventures of Sherlock Holmes
+2701    Moby-Dick
+98      A Tale of Two Cities
+174     The Picture of Dorian Gray
+345     Dracula
+5200    Metamorphosis
+1400    Great Expectations
+1260    Jane Eyre
+1952    The Yellow Wallpaper
+2591    Grimms' Fairy Tales
+6130    The Iliad
+514     Little Women
+76      Adventures of Huckleberry Finn
+1080    A Modest Proposal
+2542    A Doll's House
+4300    Ulysses
+2554    Crime and Punishment
