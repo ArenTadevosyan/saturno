@@ -20,3 +20,76 @@
 2542    A Doll's House
 4300    Ulysses
 2554    Crime and Punishment
+2600    War and Peace
+43      Strange Case of Dr Jekyll and Mr Hyde
+74      The Adventures of Tom Sawyer
+120     Treasure Island
+1232    The Prince
+16      Peter Pan
+35      The Time Machine
+36      The War of the Worlds
+768     Wuthering Heights
+45      Anne of Green Gables
+219     Heart of Darkness
+829     Gulliver's Travels
+1727    The Odyssey
+1998    Thus Spake Zarathustra
+3207    Leviathan
+6133    The Aeneid
+1497    The Republic
+244     A Study in Scarlet
+2852    The Hound of the Baskervilles
+2097    The Sign of the Four
+408     The Souls of Black Folk
+215     The Call of the Wild
+27827   The Kama Sutra of Vatsyayana
+730     Oliver Twist
+2814    Dubliners
+996     Don Quixote
+161     Sense and Sensibility
+105     Persuasion
+158     Emma
+121     Northanger Abbey
+10      The King James Bible
+205     Walden
+20203   Autobiography of Benjamin Franklin
+236     The Jungle Book
+3289    The Valley of Fear
+4363    Beyond Good and Evil
+1250    Anthem
+147     Common Sense
+55      The Wonderful Wizard of Oz
+30254   The Romance of Lust
+1399    Anna Karenina
+5827    The Problems of Philosophy
+7300    The Federalist Papers
+7370    Second Treatise of Government
+3600    Essays of Michel de Montaigne
+16328   Beowulf
+100     The Complete Works of William Shakespeare
+2680    Meditations
+1322    Leaves of Grass
+5740    Tractatus Logico-Philosophicus
+19942   Candide
+863     The Mysterious Affair at Styles
+22381   Myths of the Norsemen
+8800    The divine comedy
+1064    The Masque of the Red Death
+2148    The Works of Edgar Allan Poe
+28054   The Brothers Karamazov
+766     David Copperfield
+46      A Christmas Carol
+15399   The Interesting Narrative of the Life of Olaudah Equiano
+42      The Strange Case of Dr. Jekyll and Mr. Hyde
+31284   Josefine Mutzenbacher
+280     Records of a Family of Engineers
+3825    Pygmalion
+521     The Life and Adventures of Robinson Crusoe
+815     Democracy in America
+2446    An Occurrence at Owl Creek Bridge
+159     The Island of Doctor Moreau
+11030   Incidents in the Life of a Slave Girl
+3457    The Scarlet Letter
+16389   The Enchanted April
+1934    Songs of Innocence and Songs of Experience
+19994   Pride and Prejudice, a play

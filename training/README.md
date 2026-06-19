@@ -49,7 +49,27 @@ python3 -m training.generate --checkpoint checkpoints/saturno_lm.pt --prompt "Sa
 For NVIDIA L4 24GB, try this after the small run works:
 
 ```bash
-python3 -m training.train --data data --steps 10000 --block-size 512 --batch-size 32 --layers 8 --heads 8 --embd 512 --lr 3e-4
+python3 -m training.train --data data/gutenberg --steps 10000 --block-size 512 --batch-size 32 --layers 8 --heads 8 --embd 512 --lr 3e-4
 ```
 
 If CUDA memory runs out, lower `--batch-size` first.
+
+## Continue Training
+
+`--steps` means new steps to add in the current run.
+
+```bash
+python3 -m training.train --data data/gutenberg --resume checkpoints/saturno_lm.pt --start-step 5000 --steps 15000 --out checkpoints/saturno_lm.pt --batch-size 32 --lr 2e-4
+```
+
+This keeps the same model size and improves the existing weights.
+
+## More Books
+
+Download more Project Gutenberg texts on the server:
+
+```bash
+python3 tools/download_gutenberg.py --limit 80
+```
+
+Then continue training from the saved checkpoint.
